@@ -1,0 +1,417 @@
+{
+  "baseline": {
+    "passingNodes": 353,
+    "failingNodes": 0,
+    "skippedNodes": 7,
+    "passingTopLevelTests": 142,
+    "passingNamedSubtests": 211,
+    "skippedTopLevelTests": 7
+  },
+  "candidate": "AXENRA 1.1.0-rc.1",
+  "normalization": "Only module and renamed command-package prefixes; test names and outcomes are retained.",
+  "candidateDefault": {
+    "passingNodes": 430,
+    "failingNodes": 0,
+    "skippedNodes": 8,
+    "passingTopLevelTests": 177,
+    "passingNamedSubtests": 253,
+    "skippedTopLevelTests": 8
+  },
+  "baselineObservedNodes": 360,
+  "baselineNodesRetained": 360,
+  "missingBaselineNodes": [],
+  "newDefaultNodes": 78,
+  "newDefaultTestNodes": [
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestChromiumFrameCapabilitiesAndIsolatedProbe",
+      "outcome": "skip"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameConsumptionIsExactlyOnceUnderConcurrency",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameObservationNeverRetargetsTools",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership/bounds",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership/document",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership/dom",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership/epoch",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership/expiry",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership/session",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestFrameRejectsWrongSessionStaleDOMAndOwnership/text-limit",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/browser",
+      "test": "TestRetiredTaskKeepsArtifacts",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/identity",
+      "test": "TestDataRootReusesExistingRegistry",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/identity",
+      "test": "TestHeaderAliasesNeverDiscardConflictingPins",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/identity",
+      "test": "TestLegacyEnvironmentIsFallbackOnly",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/rfbclient",
+      "test": "TestBoundsAndUnknownEncoding",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/rfbclient",
+      "test": "TestClipboardDiscarded",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/rfbclient",
+      "test": "TestHandshakeLimits",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/rfbclient",
+      "test": "TestKeySym",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/rfbclient",
+      "test": "TestRawFrameAndInput",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/rfbclient",
+      "test": "TestResize",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestCompactMCPDiscoveryMatchesDispatch",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestLegacyIdentityPinsAreEnforced",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestMachineBindingAndInventoryRemainPassive",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestMachineHTTPWebSocketRFBAndServerInputEnforcement",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_false",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_true",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/browser/frame/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/browser/frame/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/browser/frame/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/stream/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/stream/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/stream/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/tasks/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/tasks/action/",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/tasks/action/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/tasks/action/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/tasks/af1",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestNewControlSurfacesAreAdminOnly//v1/tasks/dda",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestParentTakeoverCancelsTaskLease",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestTaskLifecycleRetainsArtifactsAndArchives",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/server",
+      "test": "TestTasksPersistBeforeBrowserAndScopeActions",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestActiveTaskCannotBeArchived",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestArchivingKeepsReceiptsAndIDReservations",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestCreateReplayAndConflict",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestDefensiveCopiesAndSessionFilter",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestDefinitionValidation",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestEmptyCheckDoesNotCertifyCompletion",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestOneConcurrentOperation",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestReceiptReplayUsesOriginalID",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestRegistryAndReceiptLimitsAreHard",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestRestartNeverReplaysSideEffects",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestTakeoverInvalidatesLateFinish",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationHistorySurvivesInvalidation",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationRequiresEveryFreshCheck",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationRequiresEveryFreshCheck/failed",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationRequiresEveryFreshCheck/missing",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationRequiresEveryFreshCheck/pass",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationRequiresEveryFreshCheck/wrong-check",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationRequiresEveryFreshCheck/wrong-generation",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestVerificationRequiresEveryFreshCheck/zero-time",
+      "outcome": "pass"
+    },
+    {
+      "package": "axenra.local/app/internal/taskboard",
+      "test": "TestWriteFailureLeavesMemoryUntouched",
+      "outcome": "pass"
+    }
+  ],
+  "scope": "Preservation of observed baseline test coverage, not a proof of all-environment behavioral equivalence."
+}

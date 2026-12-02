@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-10-16T13:43:31.668219+00:00",
+  "relativeMarkdownLinksPassed": true,
+  "goFormattingPassed": true,
+  "buildArtifactHashesMatched": true,
+  "sourceGoFiles": 149,
+  "primaryEnglishManuals": 25,
+  "readmeAndManualWordCount": 21135,
+  "screenshots": [
+    "browser",
+    "tasks",
+    "files",
+    "machines",
+    "evidence",
+    "mobile"
+  ],
+  "visualReview": "Browser, tasks, machines and 390px mobile captures opened and reviewed. These are labelled local synthetic fixtures, not an actual ChatGPT account or remote OS desktop.",
+  "noFontFiles": true,
+  "noSymlinks": true,
+  "noJellyTreeOrAssetsBundled": true,
+  "originalLicenseSHA256": "ab5670a28b88c4a1020d4fb2a9a2b6d0121193fc957f0a0128eb0d14ba06fb0d",
+  "productionQualified": false
+}

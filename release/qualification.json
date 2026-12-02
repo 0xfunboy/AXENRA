@@ -1,0 +1,104 @@
+{
+  "name": "AXENRA",
+  "version": "1.1.0-rc.1",
+  "at": "2026-10-16T13:41:06.843490+00:00",
+  "productionQualified": false,
+  "buildHost": "linux/amd64",
+  "compiler": "go1.23.2",
+  "sourceGoFiles": 149,
+  "primaryEnglishManuals": 25,
+  "toolDefinitions": 66,
+  "tests": {
+    "default": {
+      "command": "go test -count=1 -json ./...",
+      "passingNodes": 430,
+      "failingNodes": 0,
+      "skippedNodes": 8,
+      "passingTopLevelTests": 177,
+      "passingNamedSubtests": 253,
+      "skippedTopLevelTests": 8,
+      "log": "release/validation/unit-tests.jsonl"
+    },
+    "race": {
+      "command": "go test -race -count=1 -json ./...",
+      "passingNodes": 430,
+      "failingNodes": 0,
+      "skippedNodes": 8,
+      "passingTopLevelTests": 177,
+      "passingNamedSubtests": 253,
+      "skippedTopLevelTests": 8,
+      "log": "release/validation/race-tests.jsonl"
+    },
+    "native": {
+      "command": "AXENRA_E2E=1 AXENRA_TEST_NO_SANDBOX=1 AXENRA_EVIDENCE_DIR=<repo>/docs/screenshots go test -count=1 -json ./internal/browser ./internal/chat ./internal/server",
+      "passingNodes": 138,
+      "failingNodes": 0,
+      "skippedNodes": 0,
+      "passingTopLevelTests": 64,
+      "passingNamedSubtests": 74,
+      "skippedTopLevelTests": 0,
+      "log": "release/validation/native-tests.jsonl"
+    },
+    "uniqueDefaultAndNative": {
+      "passingNodes": 475,
+      "failingNodes": 0,
+      "skippedNodes": 0,
+      "passingTopLevelTests": 185,
+      "passingNamedSubtests": 290,
+      "skippedTopLevelTests": 0
+    },
+    "nativeTestsEnabledAfterDefaultSkip": [
+      "TestChromiumAcceptance",
+      "TestChromiumFrameCapabilitiesAndIsolatedProbe",
+      "TestChromiumMultiTabObservation",
+      "TestChromiumAgedBackgroundObservation",
+      "TestChromiumViewportAndPasswordFollowup",
+      "TestNativeBrowserChatBoundary",
+      "TestNativeNewComposerAndTerminalEvidence",
+      "TestGoWASMControlRoomChromium"
+    ],
+    "goVetPassed": true,
+    "wasmVetPassed": true,
+    "formattingClean": true,
+    "baselineComparison": "release/validation/baseline-comparison.json"
+  },
+  "packagedBinary": {
+    "target": "linux/amd64",
+    "sha256": "c8262ab4ba8de37b5fa671b5a19570e2f277b75a59195498cec3b2d82d22072c",
+    "passed": 30,
+    "failed": 0,
+    "log": "release/validation/binary-smoke.json"
+  },
+  "crossCompiledPlatforms": [
+    "linux/amd64",
+    "linux/arm64",
+    "darwin/amd64",
+    "darwin/arm64",
+    "windows/amd64",
+    "windows/arm64"
+  ],
+  "runtimeQualifiedPlatforms": [],
+  "limitations": [
+    "Actual Chromium with synthetic local documents; not live websites or account login.",
+    "Go/WASM fixture uses test-only CDP fetch relay and in-memory storage because about:blank is an opaque origin and the container browser policy blocks navigation.",
+    "No-sandbox option explicitly enabled only for isolated container native tests; production defaults retain sandbox.",
+    "Machine broker exercised across real local TCP/HTTP/WebSocket with synthetic RFB pixels. No actual OS desktop or real browser RFB/WebSocket runtime qualification.",
+    "Only packaged Linux amd64 executed. Other artifacts cross-compiled, unsigned and unqualified on native systems.",
+    "No user ChatGPT account, public MCP enrollment, SSH fleet, repository, cookie/profile or installed service was accessed or modified.",
+    "Included binaries built with Go 1.23.2; supported patched compiler rebuild is a production gate.",
+    "No independent security, accessibility, load/soak or durability certification."
+  ],
+  "retainedAdverseFindings": [
+    {
+      "logs": [
+        "release/validation/native-initial-test-harness-findings.jsonl",
+        "release/validation/native-compositor-readiness-findings.jsonl"
+      ],
+      "status": "Test harness and readonly compositor readiness handling corrected; final explicitly enabled native suite passed. Failed evidence retained, not counted as passing executions."
+    },
+    {
+      "log": "release/validation/toolchain-download.txt",
+      "status": "Compiler download failed; unresolved, blocks production qualification."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "actualAccountUsed": false,
+  "at": "2026-10-16T13:39:27.858072333Z",
+  "binary": "release/platforms/linux-amd64/axenra",
+  "binarySHA256": "c8262ab4ba8de37b5fa671b5a19570e2f277b75a59195498cec3b2d82d22072c",
+  "checks": [
+    {
+      "name": "authenticated health and pinned identity",
+      "passed": true
+    },
+    {
+      "name": "production flag remains false",
+      "passed": true
+    },
+    {
+      "name": "anonymous admin refused",
+      "passed": true
+    },
+    {
+      "name": "tools-only listener rejects /",
+      "passed": true
+    },
+    {
+      "name": "tools-only listener rejects /v1/health",
+      "passed": true
+    },
+    {
+      "name": "tools-only listener rejects /v1/files",
+      "passed": true
+    },
+    {
+      "name": "tools-only listener rejects /v1/tasks",
+      "passed": true
+    },
+    {
+      "name": "tools-only listener rejects /v1/machines",
+      "passed": true
+    },
+    {
+      "name": "tools-only listener rejects /v1/machines/ticket",
+      "passed": true
+    },
+    {
+      "name": "tools-only listener rejects /mcp/invalid",
+      "passed": true
+    },
+    {
+      "name": "register explicit workspace",
+      "passed": true
+    },
+    {
+      "name": "read revisioned file",
+      "passed": true
+    },
+    {
+      "name": "save exact revision",
+      "passed": true
+    },
+    {
+      "name": "stale revision refuses overwrite",
+      "passed": true
+    },
+    {
+      "name": "file permissions preserved",
+      "passed": true
+    },
+    {
+      "name": "register ordinary chat without sending",
+      "passed": true
+    },
+    {
+      "name": "no dummy message or model inference",
+      "passed": true
+    },
+    {
+      "name": "legacy inference route refused",
+      "passed": true
+    },
+    {
+      "name": "explicit user job admitted",
+      "passed": true
+    },
+    {
+      "name": "job reaches completed outcome",
+      "passed": true,
+      "detail": "completed"
+    },
+    {
+      "name": "passive machine inventory without remote probing",
+      "passed": true
+    },
+    {
+      "name": "persist queued task without browser startup",
+      "passed": true
+    },
+    {
+      "name": "task definition replay preserves identity",
+      "passed": true
+    },
+    {
+      "name": "stale task revision rejected before browser action",
+      "passed": true
+    },
+    {
+      "name": "non-loopback desktop endpoint refused",
+      "passed": true
+    },
+    {
+      "name": "full MCP compatibility default",
+      "passed": true
+    },
+    {
+      "name": "explicit compact MCP surface applied",
+      "passed": true
+    },
+    {
+      "name": "packaged CLI discovers running controller",
+      "passed": true
+    },
+    {
+      "name": "authenticated graceful stop",
+      "passed": true
+    },
+    {
+      "name": "daemon exits cleanly",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "host": "linux/amd64",
+  "passed": 30,
+  "productionQualified": false,
+  "sshServerUsed": false
+}

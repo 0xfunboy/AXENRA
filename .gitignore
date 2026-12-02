@@ -1,0 +1,16 @@
+# Private runtime state and local secrets never belong in source control.
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.p12
+*.pfx
+.axenra/
+axenra/
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
+# Generated distributables remain included in this delivery ZIP.
+/release/platforms/

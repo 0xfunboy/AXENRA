@@ -1,0 +1,6 @@
+{
+  "id": "review-root",
+  "name": "Disposable review root",
+  "workspace": "/REPLACE_WITH_AN_ABSOLUTE_REVIEWED_ROOT",
+  "allowExec": false
+}

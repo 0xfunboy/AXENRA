@@ -1,0 +1,6 @@
+release/platforms/darwin-amd64/axenra:      Mach-O 64-bit x86_64 executable, flags:<|DYLDLINK|PIE>
+release/platforms/darwin-arm64/axenra:      Mach-O 64-bit arm64 executable, flags:<|DYLDLINK|PIE>
+release/platforms/linux-amd64/axenra:       ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=vQn_n8sBYG-9owqL2wor/JoYavKxP8lz4VA-TbO3X/qU-EUDt9SejQaxos6dDS/HmUO4ojybAwBfY6E-VE4, stripped
+release/platforms/linux-arm64/axenra:       ELF 64-bit LSB executable, ARM aarch64, version 1 (SYSV), statically linked, Go BuildID=TzKVwHksx4u-O7u1mAXD/OEwRxKNW27lx1n8qYvPI/ShzGCcNUeCthEhf4us7I/xC0TL0JsDVnsD9SUGmzv, stripped
+release/platforms/windows-amd64/axenra.exe: PE32+ executable for MS Windows 6.01 (console), x86-64, 8 sections
+release/platforms/windows-arm64/axenra.exe: PE32+ executable for MS Windows 6.01 (console), ARM64, 6 sections

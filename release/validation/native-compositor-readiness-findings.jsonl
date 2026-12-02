@@ -1,0 +1,561 @@
+{"Time":"2026-10-16T13:26:11.955683453Z","Action":"start","Package":"axenra.local/app/internal/browser"}
+{"Time":"2026-10-16T13:26:11.955841641Z","Action":"start","Package":"axenra.local/app/internal/chat"}
+{"Time":"2026-10-16T13:26:11.955881981Z","Action":"start","Package":"axenra.local/app/internal/server"}
+{"Time":"2026-10-16T13:26:11.962447302Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestNativeBrowserChatBoundary"}
+{"Time":"2026-10-16T13:26:11.96255422Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestNativeBrowserChatBoundary","Output":"=== RUN   TestNativeBrowserChatBoundary\n"}
+{"Time":"2026-10-16T13:26:11.962585816Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestBuiltinCatalogIsIndependentAndComplete"}
+{"Time":"2026-10-16T13:26:11.962590473Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestBuiltinCatalogIsIndependentAndComplete","Output":"=== RUN   TestBuiltinCatalogIsIndependentAndComplete\n"}
+{"Time":"2026-10-16T13:26:11.962633977Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestBuiltinCatalogIsIndependentAndComplete","Output":"--- PASS: TestBuiltinCatalogIsIndependentAndComplete (0.00s)\n"}
+{"Time":"2026-10-16T13:26:11.962640146Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestBuiltinCatalogIsIndependentAndComplete","Elapsed":0}
+{"Time":"2026-10-16T13:26:11.962653837Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestVaultControlPlaneDoesNotLeakSecrets"}
+{"Time":"2026-10-16T13:26:11.962656811Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestVaultControlPlaneDoesNotLeakSecrets","Output":"=== RUN   TestVaultControlPlaneDoesNotLeakSecrets\n"}
+{"Time":"2026-10-16T13:26:11.962668088Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance"}
+{"Time":"2026-10-16T13:26:11.962672334Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance","Output":"=== RUN   TestChromiumAcceptance\n"}
+{"Time":"2026-10-16T13:26:11.962684512Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Navigate"}
+{"Time":"2026-10-16T13:26:11.962686976Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Navigate","Output":"=== RUN   TestChromiumAcceptance/Navigate\n"}
+{"Time":"2026-10-16T13:26:11.967002754Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestVaultControlPlaneDoesNotLeakSecrets","Output":"--- PASS: TestVaultControlPlaneDoesNotLeakSecrets (0.01s)\n"}
+{"Time":"2026-10-16T13:26:11.96729093Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestVaultControlPlaneDoesNotLeakSecrets","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:11.967304129Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestProjectHTTPAndAgentWorkspaceOwnership"}
+{"Time":"2026-10-16T13:26:11.967307344Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestProjectHTTPAndAgentWorkspaceOwnership","Output":"=== RUN   TestProjectHTTPAndAgentWorkspaceOwnership\n"}
+{"Time":"2026-10-16T13:26:11.987224883Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestProjectHTTPAndAgentWorkspaceOwnership","Output":"--- PASS: TestProjectHTTPAndAgentWorkspaceOwnership (0.02s)\n"}
+{"Time":"2026-10-16T13:26:11.987343238Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestProjectHTTPAndAgentWorkspaceOwnership","Elapsed":0.02}
+{"Time":"2026-10-16T13:26:11.987449505Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestTransferHTTPResumeChecksumAndIsolation"}
+{"Time":"2026-10-16T13:26:11.987455914Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTransferHTTPResumeChecksumAndIsolation","Output":"=== RUN   TestTransferHTTPResumeChecksumAndIsolation\n"}
+{"Time":"2026-10-16T13:26:11.993864679Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTransferHTTPResumeChecksumAndIsolation","Output":"--- PASS: TestTransferHTTPResumeChecksumAndIsolation (0.01s)\n"}
+{"Time":"2026-10-16T13:26:11.993950666Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestTransferHTTPResumeChecksumAndIsolation","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:11.993982883Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNativeAndNewRoutesRequireAdministrativeControl"}
+{"Time":"2026-10-16T13:26:11.994003464Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNativeAndNewRoutesRequireAdministrativeControl","Output":"=== RUN   TestNativeAndNewRoutesRequireAdministrativeControl\n"}
+{"Time":"2026-10-16T13:26:11.997029863Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNativeAndNewRoutesRequireAdministrativeControl","Output":"--- PASS: TestNativeAndNewRoutesRequireAdministrativeControl (0.00s)\n"}
+{"Time":"2026-10-16T13:26:11.9970817Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNativeAndNewRoutesRequireAdministrativeControl","Elapsed":0}
+{"Time":"2026-10-16T13:26:11.997096301Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestEventStreamResumeFilterAndReservedControlCapacity"}
+{"Time":"2026-10-16T13:26:11.997098514Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestEventStreamResumeFilterAndReservedControlCapacity","Output":"=== RUN   TestEventStreamResumeFilterAndReservedControlCapacity\n"}
+{"Time":"2026-10-16T13:26:12.001202014Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestEventStreamResumeFilterAndReservedControlCapacity","Output":"--- PASS: TestEventStreamResumeFilterAndReservedControlCapacity (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.001221333Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestEventStreamResumeFilterAndReservedControlCapacity","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.001229905Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement"}
+{"Time":"2026-10-16T13:26:12.00123294Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement","Output":"=== RUN   TestMachineHTTPWebSocketRFBAndServerInputEnforcement\n"}
+{"Time":"2026-10-16T13:26:12.001237106Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_false"}
+{"Time":"2026-10-16T13:26:12.001244317Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_false","Output":"=== RUN   TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_false\n"}
+{"Time":"2026-10-16T13:26:12.05988817Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_false","Output":"--- PASS: TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_false (0.05s)\n"}
+{"Time":"2026-10-16T13:26:12.059932386Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_false","Elapsed":0.05}
+{"Time":"2026-10-16T13:26:12.059946476Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_true"}
+{"Time":"2026-10-16T13:26:12.059952626Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_true","Output":"=== RUN   TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_true\n"}
+{"Time":"2026-10-16T13:26:12.127882652Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_true","Output":"--- PASS: TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_true (0.07s)\n"}
+{"Time":"2026-10-16T13:26:12.127920198Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement/interactive_true","Elapsed":0.07}
+{"Time":"2026-10-16T13:26:12.127930924Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement","Output":"--- PASS: TestMachineHTTPWebSocketRFBAndServerInputEnforcement (0.12s)\n"}
+{"Time":"2026-10-16T13:26:12.127934299Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestMachineHTTPWebSocketRFBAndServerInputEnforcement","Elapsed":0.12}
+{"Time":"2026-10-16T13:26:12.127938265Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity"}
+{"Time":"2026-10-16T13:26:12.127940768Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity","Output":"=== RUN   TestControlPlaneSecurity\n"}
+{"Time":"2026-10-16T13:26:12.127943382Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/anonymous"}
+{"Time":"2026-10-16T13:26:12.127945705Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/anonymous","Output":"=== RUN   TestControlPlaneSecurity/anonymous\n"}
+{"Time":"2026-10-16T13:26:12.128230095Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/anonymous","Output":"--- PASS: TestControlPlaneSecurity/anonymous (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.128240821Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/anonymous","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.128243926Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/bad-bearer"}
+{"Time":"2026-10-16T13:26:12.128245588Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/bad-bearer","Output":"=== RUN   TestControlPlaneSecurity/bad-bearer\n"}
+{"Time":"2026-10-16T13:26:12.128253931Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/bad-bearer","Output":"--- PASS: TestControlPlaneSecurity/bad-bearer (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.128258007Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/bad-bearer","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.128259709Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/admin"}
+{"Time":"2026-10-16T13:26:12.128261812Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/admin","Output":"=== RUN   TestControlPlaneSecurity/admin\n"}
+{"Time":"2026-10-16T13:26:12.128267631Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/admin","Output":"--- PASS: TestControlPlaneSecurity/admin (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.128269904Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/admin","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.128272178Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/rebind-host"}
+{"Time":"2026-10-16T13:26:12.128274181Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/rebind-host","Output":"=== RUN   TestControlPlaneSecurity/rebind-host\n"}
+{"Time":"2026-10-16T13:26:12.128500755Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/rebind-host","Output":"--- PASS: TestControlPlaneSecurity/rebind-host (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.128507215Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/rebind-host","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.128511541Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/cross-origin"}
+{"Time":"2026-10-16T13:26:12.128513154Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/cross-origin","Output":"=== RUN   TestControlPlaneSecurity/cross-origin\n"}
+{"Time":"2026-10-16T13:26:12.128575425Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/cross-origin","Output":"--- PASS: TestControlPlaneSecurity/cross-origin (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.128577949Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/cross-origin","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.128580974Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/null-origin"}
+{"Time":"2026-10-16T13:26:12.128582546Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/null-origin","Output":"=== RUN   TestControlPlaneSecurity/null-origin\n"}
+{"Time":"2026-10-16T13:26:12.128630186Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/null-origin","Output":"--- PASS: TestControlPlaneSecurity/null-origin (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.12863275Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/null-origin","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.128634553Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/same-origin"}
+{"Time":"2026-10-16T13:26:12.128636265Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/same-origin","Output":"=== RUN   TestControlPlaneSecurity/same-origin\n"}
+{"Time":"2026-10-16T13:26:12.128697586Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/same-origin","Output":"--- PASS: TestControlPlaneSecurity/same-origin (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.128699929Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity/same-origin","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.129082274Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity","Output":"--- PASS: TestControlPlaneSecurity (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.129090055Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestControlPlaneSecurity","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.12909281Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestScopedMCPDoesNotAuthorizeItself"}
+{"Time":"2026-10-16T13:26:12.129094692Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestScopedMCPDoesNotAuthorizeItself","Output":"=== RUN   TestScopedMCPDoesNotAuthorizeItself\n"}
+{"Time":"2026-10-16T13:26:12.132375307Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestScopedMCPDoesNotAuthorizeItself","Output":"--- PASS: TestScopedMCPDoesNotAuthorizeItself (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.13239071Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestScopedMCPDoesNotAuthorizeItself","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.132393995Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestWorkspaceAndWrapperBoundaries"}
+{"Time":"2026-10-16T13:26:12.132418371Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestWorkspaceAndWrapperBoundaries","Output":"=== RUN   TestWorkspaceAndWrapperBoundaries\n"}
+{"Time":"2026-10-16T13:26:12.149165167Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestWorkspaceAndWrapperBoundaries","Output":"--- PASS: TestWorkspaceAndWrapperBoundaries (0.02s)\n"}
+{"Time":"2026-10-16T13:26:12.149206468Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestWorkspaceAndWrapperBoundaries","Elapsed":0.02}
+{"Time":"2026-10-16T13:26:12.149215131Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestObservationDoesNotStealControl"}
+{"Time":"2026-10-16T13:26:12.149219257Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestObservationDoesNotStealControl","Output":"=== RUN   TestObservationDoesNotStealControl\n"}
+{"Time":"2026-10-16T13:26:12.153596711Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestObservationDoesNotStealControl","Output":"--- PASS: TestObservationDoesNotStealControl (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.153789706Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestObservationDoesNotStealControl","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.153804728Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestApprovalDenyAndSingleUse"}
+{"Time":"2026-10-16T13:26:12.153808774Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestApprovalDenyAndSingleUse","Output":"=== RUN   TestApprovalDenyAndSingleUse\n"}
+{"Time":"2026-10-16T13:26:12.156177272Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestApprovalDenyAndSingleUse","Output":"--- PASS: TestApprovalDenyAndSingleUse (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.156197081Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestApprovalDenyAndSingleUse","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.1562028Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestCatalogContracts"}
+{"Time":"2026-10-16T13:26:12.156206115Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestCatalogContracts","Output":"=== RUN   TestCatalogContracts\n"}
+{"Time":"2026-10-16T13:26:12.15637925Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestCatalogContracts","Output":"--- PASS: TestCatalogContracts (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.156389716Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestCatalogContracts","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.156416145Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestConcurrentSessionRegistration"}
+{"Time":"2026-10-16T13:26:12.156435043Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestConcurrentSessionRegistration","Output":"=== RUN   TestConcurrentSessionRegistration\n"}
+{"Time":"2026-10-16T13:26:12.177557977Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestConcurrentSessionRegistration","Output":"--- PASS: TestConcurrentSessionRegistration (0.02s)\n"}
+{"Time":"2026-10-16T13:26:12.177591156Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestConcurrentSessionRegistration","Elapsed":0.02}
+{"Time":"2026-10-16T13:26:12.177597725Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestTriggerScopesAndRevocation"}
+{"Time":"2026-10-16T13:26:12.177600439Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTriggerScopesAndRevocation","Output":"=== RUN   TestTriggerScopesAndRevocation\n"}
+{"Time":"2026-10-16T13:26:12.181540508Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTriggerScopesAndRevocation","Output":"--- PASS: TestTriggerScopesAndRevocation (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.181562721Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestTriggerScopesAndRevocation","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.181566526Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestIdentityRejectedBeforeMutation"}
+{"Time":"2026-10-16T13:26:12.181572976Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestIdentityRejectedBeforeMutation","Output":"=== RUN   TestIdentityRejectedBeforeMutation\n"}
+{"Time":"2026-10-16T13:26:12.185638069Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestIdentityRejectedBeforeMutation","Output":"--- PASS: TestIdentityRejectedBeforeMutation (0.01s)\n"}
+{"Time":"2026-10-16T13:26:12.1856594Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestIdentityRejectedBeforeMutation","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:12.185665039Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestBoundSessionCannotRetargetOrDelete"}
+{"Time":"2026-10-16T13:26:12.185667262Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestBoundSessionCannotRetargetOrDelete","Output":"=== RUN   TestBoundSessionCannotRetargetOrDelete\n"}
+{"Time":"2026-10-16T13:26:12.187911957Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestBoundSessionCannotRetargetOrDelete","Output":"--- PASS: TestBoundSessionCannotRetargetOrDelete (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.187931436Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestBoundSessionCannotRetargetOrDelete","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.188153594Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestUITicketSingleUseAndCookie"}
+{"Time":"2026-10-16T13:26:12.188161806Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestUITicketSingleUseAndCookie","Output":"=== RUN   TestUITicketSingleUseAndCookie\n"}
+{"Time":"2026-10-16T13:26:12.195276232Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestUITicketSingleUseAndCookie","Output":"--- PASS: TestUITicketSingleUseAndCookie (0.01s)\n"}
+{"Time":"2026-10-16T13:26:12.19529486Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestUITicketSingleUseAndCookie","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:12.19530823Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestPublicMCPIsolation"}
+{"Time":"2026-10-16T13:26:12.195311264Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestPublicMCPIsolation","Output":"=== RUN   TestPublicMCPIsolation\n"}
+{"Time":"2026-10-16T13:26:12.199742028Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestPublicMCPIsolation","Output":"--- PASS: TestPublicMCPIsolation (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.199759453Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestPublicMCPIsolation","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.19976372Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestAttachmentRegistrationPreservesFilenameAndScope"}
+{"Time":"2026-10-16T13:26:12.199766233Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestAttachmentRegistrationPreservesFilenameAndScope","Output":"=== RUN   TestAttachmentRegistrationPreservesFilenameAndScope\n"}
+{"Time":"2026-10-16T13:26:12.202861173Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestAttachmentRegistrationPreservesFilenameAndScope","Output":"--- PASS: TestAttachmentRegistrationPreservesFilenameAndScope (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.202876506Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestAttachmentRegistrationPreservesFilenameAndScope","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.202881764Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestGoWASMControlRoomChromium"}
+{"Time":"2026-10-16T13:26:12.202884538Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestGoWASMControlRoomChromium","Output":"=== RUN   TestGoWASMControlRoomChromium\n"}
+{"Time":"2026-10-16T13:26:12.43256201Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Navigate","Output":"    chromium_test.go:48: Synthetic local document: this does not qualify external navigation, which environment policy blocks.\n"}
+{"Time":"2026-10-16T13:26:12.439176993Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Navigate","Output":"--- PASS: TestChromiumAcceptance/Navigate (0.48s)\n"}
+{"Time":"2026-10-16T13:26:12.439353814Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Navigate","Elapsed":0.48}
+{"Time":"2026-10-16T13:26:12.439363939Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/SemanticSnapshot"}
+{"Time":"2026-10-16T13:26:12.439366163Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/SemanticSnapshot","Output":"=== RUN   TestChromiumAcceptance/SemanticSnapshot\n"}
+{"Time":"2026-10-16T13:26:12.449042933Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestNativeBrowserChatBoundary","Output":"    browser_test.go:46: Real Chromium DOM and input on a synthetic local document. Browser navigation and ChatGPT account are not qualified.\n"}
+{"Time":"2026-10-16T13:26:12.456643988Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/SemanticSnapshot","Output":"--- PASS: TestChromiumAcceptance/SemanticSnapshot (0.02s)\n"}
+{"Time":"2026-10-16T13:26:12.456681483Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/SemanticSnapshot","Elapsed":0.02}
+{"Time":"2026-10-16T13:26:12.456689465Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/FillAndClick"}
+{"Time":"2026-10-16T13:26:12.456693191Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/FillAndClick","Output":"=== RUN   TestChromiumAcceptance/FillAndClick\n"}
+{"Time":"2026-10-16T13:26:12.508612193Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/FillAndClick","Output":"--- PASS: TestChromiumAcceptance/FillAndClick (0.05s)\n"}
+{"Time":"2026-10-16T13:26:12.50865787Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/FillAndClick","Elapsed":0.05}
+{"Time":"2026-10-16T13:26:12.508663619Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/CheckboxAndSelect"}
+{"Time":"2026-10-16T13:26:12.508666283Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/CheckboxAndSelect","Output":"=== RUN   TestChromiumAcceptance/CheckboxAndSelect\n"}
+{"Time":"2026-10-16T13:26:12.538355943Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/CheckboxAndSelect","Output":"--- PASS: TestChromiumAcceptance/CheckboxAndSelect (0.03s)\n"}
+{"Time":"2026-10-16T13:26:12.538424044Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/CheckboxAndSelect","Elapsed":0.03}
+{"Time":"2026-10-16T13:26:12.538432276Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ShadowDOM"}
+{"Time":"2026-10-16T13:26:12.538436432Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ShadowDOM","Output":"=== RUN   TestChromiumAcceptance/ShadowDOM\n"}
+{"Time":"2026-10-16T13:26:12.545061235Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ShadowDOM","Output":"--- PASS: TestChromiumAcceptance/ShadowDOM (0.01s)\n"}
+{"Time":"2026-10-16T13:26:12.545095666Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ShadowDOM","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:12.545102106Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ImageReady"}
+{"Time":"2026-10-16T13:26:12.545104249Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ImageReady","Output":"=== RUN   TestChromiumAcceptance/ImageReady\n"}
+{"Time":"2026-10-16T13:26:12.559988815Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ImageReady","Output":"--- PASS: TestChromiumAcceptance/ImageReady (0.01s)\n"}
+{"Time":"2026-10-16T13:26:12.560025439Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ImageReady","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:12.560031158Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ScreenshotArtifact"}
+{"Time":"2026-10-16T13:26:12.560034272Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ScreenshotArtifact","Output":"=== RUN   TestChromiumAcceptance/ScreenshotArtifact\n"}
+{"Time":"2026-10-16T13:26:12.612727808Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ScreenshotArtifact","Output":"--- PASS: TestChromiumAcceptance/ScreenshotArtifact (0.05s)\n"}
+{"Time":"2026-10-16T13:26:12.612775949Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ScreenshotArtifact","Elapsed":0.05}
+{"Time":"2026-10-16T13:26:12.612784462Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Accessibility"}
+{"Time":"2026-10-16T13:26:12.612788478Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Accessibility","Output":"=== RUN   TestChromiumAcceptance/Accessibility\n"}
+{"Time":"2026-10-16T13:26:12.62101739Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Accessibility","Output":"--- PASS: TestChromiumAcceptance/Accessibility (0.01s)\n"}
+{"Time":"2026-10-16T13:26:12.621262281Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Accessibility","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:12.621332044Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Upload"}
+{"Time":"2026-10-16T13:26:12.621337723Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Upload","Output":"=== RUN   TestChromiumAcceptance/Upload\n"}
+{"Time":"2026-10-16T13:26:12.635340562Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Upload","Output":"--- PASS: TestChromiumAcceptance/Upload (0.01s)\n"}
+{"Time":"2026-10-16T13:26:12.635660154Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Upload","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:12.63571784Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/StaleReference"}
+{"Time":"2026-10-16T13:26:12.635720714Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/StaleReference","Output":"=== RUN   TestChromiumAcceptance/StaleReference\n"}
+{"Time":"2026-10-16T13:26:12.644042513Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/StaleReference","Output":"--- PASS: TestChromiumAcceptance/StaleReference (0.01s)\n"}
+{"Time":"2026-10-16T13:26:12.644087309Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/StaleReference","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:12.644099928Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ConsoleEventTransport"}
+{"Time":"2026-10-16T13:26:12.644104244Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ConsoleEventTransport","Output":"=== RUN   TestChromiumAcceptance/ConsoleEventTransport\n"}
+{"Time":"2026-10-16T13:26:12.705680353Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestNativeBrowserChatBoundary","Output":"--- PASS: TestNativeBrowserChatBoundary (0.74s)\n"}
+{"Time":"2026-10-16T13:26:12.705733231Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestNativeBrowserChatBoundary","Elapsed":0.74}
+{"Time":"2026-10-16T13:26:12.705744447Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestNativeNewComposerAndTerminalEvidence"}
+{"Time":"2026-10-16T13:26:12.705747782Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestNativeNewComposerAndTerminalEvidence","Output":"=== RUN   TestNativeNewComposerAndTerminalEvidence\n"}
+{"Time":"2026-10-16T13:26:12.757360543Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ConsoleEventTransport","Output":"--- PASS: TestChromiumAcceptance/ConsoleEventTransport (0.11s)\n"}
+{"Time":"2026-10-16T13:26:12.757481091Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/ConsoleEventTransport","Elapsed":0.11}
+{"Time":"2026-10-16T13:26:12.75748732Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/TakeControl"}
+{"Time":"2026-10-16T13:26:12.757496053Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/TakeControl","Output":"=== RUN   TestChromiumAcceptance/TakeControl\n"}
+{"Time":"2026-10-16T13:26:12.761061538Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/TakeControl","Output":"--- PASS: TestChromiumAcceptance/TakeControl (0.00s)\n"}
+{"Time":"2026-10-16T13:26:12.761160645Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/TakeControl","Elapsed":0}
+{"Time":"2026-10-16T13:26:12.761165091Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/IsolatedSession"}
+{"Time":"2026-10-16T13:26:12.761167194Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/IsolatedSession","Output":"=== RUN   TestChromiumAcceptance/IsolatedSession\n"}
+{"Time":"2026-10-16T13:26:13.248291923Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/IsolatedSession","Output":"--- PASS: TestChromiumAcceptance/IsolatedSession (0.49s)\n"}
+{"Time":"2026-10-16T13:26:13.248334536Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/IsolatedSession","Elapsed":0.49}
+{"Time":"2026-10-16T13:26:13.248345262Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Tabs"}
+{"Time":"2026-10-16T13:26:13.248348987Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Tabs","Output":"=== RUN   TestChromiumAcceptance/Tabs\n"}
+{"Time":"2026-10-16T13:26:13.349924744Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Tabs","Output":"--- PASS: TestChromiumAcceptance/Tabs (0.10s)\n"}
+{"Time":"2026-10-16T13:26:13.350102226Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance/Tabs","Elapsed":0.1}
+{"Time":"2026-10-16T13:26:13.38177447Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestNativeNewComposerAndTerminalEvidence","Output":"--- PASS: TestNativeNewComposerAndTerminalEvidence (0.68s)\n"}
+{"Time":"2026-10-16T13:26:13.38180828Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestNativeNewComposerAndTerminalEvidence","Elapsed":0.68}
+{"Time":"2026-10-16T13:26:13.381816482Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestConcurrentIdempotency"}
+{"Time":"2026-10-16T13:26:13.381819386Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestConcurrentIdempotency","Output":"=== RUN   TestConcurrentIdempotency\n"}
+{"Time":"2026-10-16T13:26:13.389002153Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestConcurrentIdempotency","Output":"--- PASS: TestConcurrentIdempotency (0.01s)\n"}
+{"Time":"2026-10-16T13:26:13.38903386Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestConcurrentIdempotency","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:13.389039688Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestConflictingReplayRejected"}
+{"Time":"2026-10-16T13:26:13.389042613Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestConflictingReplayRejected","Output":"=== RUN   TestConflictingReplayRejected\n"}
+{"Time":"2026-10-16T13:26:13.389045797Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestConflictingReplayRejected","Output":"--- PASS: TestConflictingReplayRejected (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.38904777Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestConflictingReplayRejected","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.389051145Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestPrepareDoesNotSend"}
+{"Time":"2026-10-16T13:26:13.389052607Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestPrepareDoesNotSend","Output":"=== RUN   TestPrepareDoesNotSend\n"}
+{"Time":"2026-10-16T13:26:13.389065336Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestPrepareDoesNotSend","Output":"--- PASS: TestPrepareDoesNotSend (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.38906773Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestPrepareDoesNotSend","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.389069903Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends"}
+{"Time":"2026-10-16T13:26:13.389071646Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends","Output":"=== RUN   TestUnsafeComposerNeverSends\n"}
+{"Time":"2026-10-16T13:26:13.389073919Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/draft"}
+{"Time":"2026-10-16T13:26:13.389075381Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/draft","Output":"=== RUN   TestUnsafeComposerNeverSends/draft\n"}
+{"Time":"2026-10-16T13:26:13.390183948Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/draft","Output":"--- PASS: TestUnsafeComposerNeverSends/draft (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.390199381Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/draft","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.390202355Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/login"}
+{"Time":"2026-10-16T13:26:13.390204308Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/login","Output":"=== RUN   TestUnsafeComposerNeverSends/login\n"}
+{"Time":"2026-10-16T13:26:13.392353442Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/login","Output":"--- PASS: TestUnsafeComposerNeverSends/login (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.392570933Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/login","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.392576512Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/challenge"}
+{"Time":"2026-10-16T13:26:13.392582701Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/challenge","Output":"=== RUN   TestUnsafeComposerNeverSends/challenge\n"}
+{"Time":"2026-10-16T13:26:13.394680369Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/challenge","Output":"--- PASS: TestUnsafeComposerNeverSends/challenge (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.394690504Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/challenge","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.394694029Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/busy"}
+{"Time":"2026-10-16T13:26:13.394696502Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/busy","Output":"=== RUN   TestUnsafeComposerNeverSends/busy\n"}
+{"Time":"2026-10-16T13:26:13.396159713Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/busy","Output":"--- PASS: TestUnsafeComposerNeverSends/busy (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.396169127Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/busy","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.396172162Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/missing"}
+{"Time":"2026-10-16T13:26:13.396174565Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/missing","Output":"=== RUN   TestUnsafeComposerNeverSends/missing\n"}
+{"Time":"2026-10-16T13:26:13.398327194Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/missing","Output":"--- PASS: TestUnsafeComposerNeverSends/missing (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.3983446Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends/missing","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.398361154Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends","Output":"--- PASS: TestUnsafeComposerNeverSends (0.01s)\n"}
+{"Time":"2026-10-16T13:26:13.398364359Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestUnsafeComposerNeverSends","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:13.398367243Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestImmediateTakeoverCancelsBlockedPreparation"}
+{"Time":"2026-10-16T13:26:13.398369066Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestImmediateTakeoverCancelsBlockedPreparation","Output":"=== RUN   TestImmediateTakeoverCancelsBlockedPreparation\n"}
+{"Time":"2026-10-16T13:26:13.401004283Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestImmediateTakeoverCancelsBlockedPreparation","Output":"--- PASS: TestImmediateTakeoverCancelsBlockedPreparation (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.401020597Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestImmediateTakeoverCancelsBlockedPreparation","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.401025344Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestRequestUncertaintyNeverReplays"}
+{"Time":"2026-10-16T13:26:13.40102952Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestRequestUncertaintyNeverReplays","Output":"=== RUN   TestRequestUncertaintyNeverReplays\n"}
+{"Time":"2026-10-16T13:26:13.402384912Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestRequestUncertaintyNeverReplays","Output":"--- PASS: TestRequestUncertaintyNeverReplays (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.402419313Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestRequestUncertaintyNeverReplays","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.40242443Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay"}
+{"Time":"2026-10-16T13:26:13.402427384Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay","Output":"=== RUN   TestDurableRestartNoReplay\n"}
+{"Time":"2026-10-16T13:26:13.40243145Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/queued"}
+{"Time":"2026-10-16T13:26:13.402446693Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/queued","Output":"=== RUN   TestDurableRestartNoReplay/queued\n"}
+{"Time":"2026-10-16T13:26:13.40338594Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/queued","Output":"--- PASS: TestDurableRestartNoReplay/queued (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.403425218Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/queued","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.403430476Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/preparing"}
+{"Time":"2026-10-16T13:26:13.40343346Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/preparing","Output":"=== RUN   TestDurableRestartNoReplay/preparing\n"}
+{"Time":"2026-10-16T13:26:13.403997453Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/preparing","Output":"--- PASS: TestDurableRestartNoReplay/preparing (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.40400891Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/preparing","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.404013407Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/sending"}
+{"Time":"2026-10-16T13:26:13.404016401Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/sending","Output":"=== RUN   TestDurableRestartNoReplay/sending\n"}
+{"Time":"2026-10-16T13:26:13.404597319Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/sending","Output":"--- PASS: TestDurableRestartNoReplay/sending (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.404606062Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/sending","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.404610589Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/dispatched"}
+{"Time":"2026-10-16T13:26:13.404613032Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/dispatched","Output":"=== RUN   TestDurableRestartNoReplay/dispatched\n"}
+{"Time":"2026-10-16T13:26:13.405110627Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/dispatched","Output":"--- PASS: TestDurableRestartNoReplay/dispatched (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.405116135Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/dispatched","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.40511965Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/delivered"}
+{"Time":"2026-10-16T13:26:13.405122825Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/delivered","Output":"=== RUN   TestDurableRestartNoReplay/delivered\n"}
+{"Time":"2026-10-16T13:26:13.405868566Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/delivered","Output":"--- PASS: TestDurableRestartNoReplay/delivered (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.40587791Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/delivered","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.405881305Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/running"}
+{"Time":"2026-10-16T13:26:13.40588423Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/running","Output":"=== RUN   TestDurableRestartNoReplay/running\n"}
+{"Time":"2026-10-16T13:26:13.406495963Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/running","Output":"--- PASS: TestDurableRestartNoReplay/running (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.406506378Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/running","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.406510945Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/completed"}
+{"Time":"2026-10-16T13:26:13.406516513Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/completed","Output":"=== RUN   TestDurableRestartNoReplay/completed\n"}
+{"Time":"2026-10-16T13:26:13.407010964Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/completed","Output":"--- PASS: TestDurableRestartNoReplay/completed (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.407016752Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay/completed","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.407020267Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay","Output":"--- PASS: TestDurableRestartNoReplay (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.407023282Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestDurableRestartNoReplay","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.407026927Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestExactTurnStop"}
+{"Time":"2026-10-16T13:26:13.407029901Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestExactTurnStop","Output":"=== RUN   TestExactTurnStop\n"}
+{"Time":"2026-10-16T13:26:13.428927119Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestExactTurnStop","Output":"--- PASS: TestExactTurnStop (0.02s)\n"}
+{"Time":"2026-10-16T13:26:13.429057552Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestExactTurnStop","Elapsed":0.02}
+{"Time":"2026-10-16T13:26:13.429063501Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestBindingRevisionAndDuplicateConversation"}
+{"Time":"2026-10-16T13:26:13.429065834Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestBindingRevisionAndDuplicateConversation","Output":"=== RUN   TestBindingRevisionAndDuplicateConversation\n"}
+{"Time":"2026-10-16T13:26:13.429552723Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestBindingRevisionAndDuplicateConversation","Output":"--- PASS: TestBindingRevisionAndDuplicateConversation (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.429566253Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestBindingRevisionAndDuplicateConversation","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.429569438Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestFIFOQueue"}
+{"Time":"2026-10-16T13:26:13.429571901Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestFIFOQueue","Output":"=== RUN   TestFIFOQueue\n"}
+{"Time":"2026-10-16T13:26:13.469233514Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance","Output":"--- PASS: TestChromiumAcceptance (1.51s)\n"}
+{"Time":"2026-10-16T13:26:13.469270909Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAcceptance","Elapsed":1.51}
+{"Time":"2026-10-16T13:26:13.469276567Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestControlDefaultsToHuman"}
+{"Time":"2026-10-16T13:26:13.46927873Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestControlDefaultsToHuman","Output":"=== RUN   TestControlDefaultsToHuman\n"}
+{"Time":"2026-10-16T13:26:13.469477233Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestControlDefaultsToHuman","Output":"--- PASS: TestControlDefaultsToHuman (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.469483783Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestControlDefaultsToHuman","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.469486417Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestTakeoverCancelsInFlight"}
+{"Time":"2026-10-16T13:26:13.4694887Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestTakeoverCancelsInFlight","Output":"=== RUN   TestTakeoverCancelsInFlight\n"}
+{"Time":"2026-10-16T13:26:13.469633785Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestTakeoverCancelsInFlight","Output":"--- PASS: TestTakeoverCancelsInFlight (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.469638822Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestTakeoverCancelsInFlight","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.469640885Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestURLPolicy"}
+{"Time":"2026-10-16T13:26:13.469643038Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestURLPolicy","Output":"=== RUN   TestURLPolicy\n"}
+{"Time":"2026-10-16T13:26:13.469665131Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestURLPolicy","Output":"--- PASS: TestURLPolicy (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.469667144Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestURLPolicy","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.469672332Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestArtifactIntegrity"}
+{"Time":"2026-10-16T13:26:13.469673754Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestArtifactIntegrity","Output":"=== RUN   TestArtifactIntegrity\n"}
+{"Time":"2026-10-16T13:26:13.470476659Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestArtifactIntegrity","Output":"--- PASS: TestArtifactIntegrity (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.470489448Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestArtifactIntegrity","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.470491852Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestBridgeCancellationDoesNotReplay"}
+{"Time":"2026-10-16T13:26:13.470493484Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestBridgeCancellationDoesNotReplay","Output":"=== RUN   TestBridgeCancellationDoesNotReplay\n"}
+{"Time":"2026-10-16T13:26:13.47049715Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestBridgeCancellationDoesNotReplay","Output":"--- PASS: TestBridgeCancellationDoesNotReplay (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.470498982Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestBridgeCancellationDoesNotReplay","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.470501726Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe"}
+{"Time":"2026-10-16T13:26:13.470503399Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe","Output":"=== RUN   TestChromiumFrameCapabilitiesAndIsolatedProbe\n"}
+{"Time":"2026-10-16T13:26:13.798460814Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestFIFOQueue","Output":"--- PASS: TestFIFOQueue (0.37s)\n"}
+{"Time":"2026-10-16T13:26:13.79850579Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestFIFOQueue","Elapsed":0.37}
+{"Time":"2026-10-16T13:26:13.798513732Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestNoCompletionWithoutDeliveredUserMessage"}
+{"Time":"2026-10-16T13:26:13.798517077Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestNoCompletionWithoutDeliveredUserMessage","Output":"=== RUN   TestNoCompletionWithoutDeliveredUserMessage\n"}
+{"Time":"2026-10-16T13:26:13.822004924Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe/CSSCoordinatesWithDPR2"}
+{"Time":"2026-10-16T13:26:13.822037011Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe/CSSCoordinatesWithDPR2","Output":"=== RUN   TestChromiumFrameCapabilitiesAndIsolatedProbe/CSSCoordinatesWithDPR2\n"}
+{"Time":"2026-10-16T13:26:13.842431515Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe","Output":"    frame_chromium_test.go:39: CDP Page.captureScreenshot (-32000): Unable to capture screenshot\n"}
+{"Time":"2026-10-16T13:26:13.842466466Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe/CSSCoordinatesWithDPR2","Output":"    testing.go:1577: test executed panic(nil) or runtime.Goexit: subtest may have called FailNow on a parent test\n"}
+{"Time":"2026-10-16T13:26:13.842473196Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe/CSSCoordinatesWithDPR2","Output":"--- FAIL: TestChromiumFrameCapabilitiesAndIsolatedProbe/CSSCoordinatesWithDPR2 (0.02s)\n"}
+{"Time":"2026-10-16T13:26:13.891514761Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestNoCompletionWithoutDeliveredUserMessage","Output":"--- PASS: TestNoCompletionWithoutDeliveredUserMessage (0.09s)\n"}
+{"Time":"2026-10-16T13:26:13.891552266Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestNoCompletionWithoutDeliveredUserMessage","Elapsed":0.09}
+{"Time":"2026-10-16T13:26:13.891559166Z","Action":"run","Package":"axenra.local/app/internal/chat","Test":"TestInputsValidated"}
+{"Time":"2026-10-16T13:26:13.891562121Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestInputsValidated","Output":"=== RUN   TestInputsValidated\n"}
+{"Time":"2026-10-16T13:26:13.891571705Z","Action":"output","Package":"axenra.local/app/internal/chat","Test":"TestInputsValidated","Output":"--- PASS: TestInputsValidated (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.891579486Z","Action":"pass","Package":"axenra.local/app/internal/chat","Test":"TestInputsValidated","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.891582391Z","Action":"output","Package":"axenra.local/app/internal/chat","Output":"PASS\n"}
+{"Time":"2026-10-16T13:26:13.892278488Z","Action":"output","Package":"axenra.local/app/internal/chat","Output":"ok  \taxenra.local/app/internal/chat\t1.936s\n"}
+{"Time":"2026-10-16T13:26:13.892349303Z","Action":"pass","Package":"axenra.local/app/internal/chat","Elapsed":1.937}
+{"Time":"2026-10-16T13:26:13.892924878Z","Action":"fail","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe/CSSCoordinatesWithDPR2","Elapsed":0.02}
+{"Time":"2026-10-16T13:26:13.892938338Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe","Output":"--- FAIL: TestChromiumFrameCapabilitiesAndIsolatedProbe (0.42s)\n"}
+{"Time":"2026-10-16T13:26:13.893040329Z","Action":"fail","Package":"axenra.local/app/internal/browser","Test":"TestChromiumFrameCapabilitiesAndIsolatedProbe","Elapsed":0.42}
+{"Time":"2026-10-16T13:26:13.893046658Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameObservationNeverRetargetsTools"}
+{"Time":"2026-10-16T13:26:13.893049973Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameObservationNeverRetargetsTools","Output":"=== RUN   TestFrameObservationNeverRetargetsTools\n"}
+{"Time":"2026-10-16T13:26:13.893520383Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameObservationNeverRetargetsTools","Output":"--- PASS: TestFrameObservationNeverRetargetsTools (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.893533642Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameObservationNeverRetargetsTools","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.89353867Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership"}
+{"Time":"2026-10-16T13:26:13.893542105Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership\n"}
+{"Time":"2026-10-16T13:26:13.893545981Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/session"}
+{"Time":"2026-10-16T13:26:13.893549045Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/session","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership/session\n"}
+{"Time":"2026-10-16T13:26:13.893733778Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/session","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership/session (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.893746497Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/session","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.893751794Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/document"}
+{"Time":"2026-10-16T13:26:13.893754809Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/document","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership/document\n"}
+{"Time":"2026-10-16T13:26:13.894021423Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/document","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership/document (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.894031698Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/document","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.89404026Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/dom"}
+{"Time":"2026-10-16T13:26:13.894043676Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/dom","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership/dom\n"}
+{"Time":"2026-10-16T13:26:13.894217542Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/dom","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership/dom (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.894226676Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/dom","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.894230882Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/epoch"}
+{"Time":"2026-10-16T13:26:13.894234007Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/epoch","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership/epoch\n"}
+{"Time":"2026-10-16T13:26:13.894420953Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/epoch","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership/epoch (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.894429976Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/epoch","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.894434312Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/expiry"}
+{"Time":"2026-10-16T13:26:13.894437477Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/expiry","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership/expiry\n"}
+{"Time":"2026-10-16T13:26:13.894621359Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/expiry","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership/expiry (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.894633677Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/expiry","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.894637703Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/bounds"}
+{"Time":"2026-10-16T13:26:13.894640727Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/bounds","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership/bounds\n"}
+{"Time":"2026-10-16T13:26:13.894830748Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/bounds","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership/bounds (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.894839721Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/bounds","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.894843647Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/text-limit"}
+{"Time":"2026-10-16T13:26:13.894846731Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/text-limit","Output":"=== RUN   TestFrameRejectsWrongSessionStaleDOMAndOwnership/text-limit\n"}
+{"Time":"2026-10-16T13:26:13.895043041Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/text-limit","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership/text-limit (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.895056661Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership/text-limit","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.895061459Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership","Output":"--- PASS: TestFrameRejectsWrongSessionStaleDOMAndOwnership (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.895065354Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameRejectsWrongSessionStaleDOMAndOwnership","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.89506889Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestFrameConsumptionIsExactlyOnceUnderConcurrency"}
+{"Time":"2026-10-16T13:26:13.895073607Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameConsumptionIsExactlyOnceUnderConcurrency","Output":"=== RUN   TestFrameConsumptionIsExactlyOnceUnderConcurrency\n"}
+{"Time":"2026-10-16T13:26:13.895371977Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestFrameConsumptionIsExactlyOnceUnderConcurrency","Output":"--- PASS: TestFrameConsumptionIsExactlyOnceUnderConcurrency (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.89538078Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestFrameConsumptionIsExactlyOnceUnderConcurrency","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.895385467Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestRetiredTaskKeepsArtifacts"}
+{"Time":"2026-10-16T13:26:13.895389313Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestRetiredTaskKeepsArtifacts","Output":"=== RUN   TestRetiredTaskKeepsArtifacts\n"}
+{"Time":"2026-10-16T13:26:13.895975709Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestRetiredTaskKeepsArtifacts","Output":"--- PASS: TestRetiredTaskKeepsArtifacts (0.00s)\n"}
+{"Time":"2026-10-16T13:26:13.895986975Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestRetiredTaskKeepsArtifacts","Elapsed":0}
+{"Time":"2026-10-16T13:26:13.895992113Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumMultiTabObservation"}
+{"Time":"2026-10-16T13:26:13.895995338Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumMultiTabObservation","Output":"=== RUN   TestChromiumMultiTabObservation\n"}
+{"Time":"2026-10-16T13:26:14.331009033Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumMultiTabObservation","Output":"    multitab_chromium_test.go:115: Physically background B captured in 27.354908ms; A=visible:true, B=hidden:false\n"}
+{"Time":"2026-10-16T13:26:14.461183994Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumMultiTabObservation","Output":"--- PASS: TestChromiumMultiTabObservation (0.57s)\n"}
+{"Time":"2026-10-16T13:26:14.461247878Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumMultiTabObservation","Elapsed":0.57}
+{"Time":"2026-10-16T13:26:14.461270962Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation"}
+{"Time":"2026-10-16T13:26:14.461274798Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"=== RUN   TestChromiumAgedBackgroundObservation\n"}
+{"Time":"2026-10-16T13:26:15.034596335Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestGoWASMControlRoomChromium","Output":"    unified_test.go:285: Real Go WASM/DOM/Chromium; fetch relayed by test to real HTTP server because URLBlocklist=* is enforced. No external navigation or real login tested.\n"}
+{"Time":"2026-10-16T13:26:17.206079511Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestGoWASMControlRoomChromium","Output":"    unified_test.go:409: Actual Go/WASM UI form, task creation without startup, separate Chromium task, frame capture, saved artifact, explicit title verification and passive inventory passed. Synthetic fixture; in-memory test Web Storage; no real ChatGPT/SSH/OS desktop login.\n"}
+{"Time":"2026-10-16T13:26:17.302457582Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestGoWASMControlRoomChromium","Output":"--- PASS: TestGoWASMControlRoomChromium (5.10s)\n"}
+{"Time":"2026-10-16T13:26:17.30249649Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestGoWASMControlRoomChromium","Elapsed":5.1}
+{"Time":"2026-10-16T13:26:17.302502769Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestPublicMultiWorkspaceScopeAndRetargetRevocation"}
+{"Time":"2026-10-16T13:26:17.302505583Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestPublicMultiWorkspaceScopeAndRetargetRevocation","Output":"=== RUN   TestPublicMultiWorkspaceScopeAndRetargetRevocation\n"}
+{"Time":"2026-10-16T13:26:17.307626776Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestPublicMultiWorkspaceScopeAndRetargetRevocation","Output":"--- PASS: TestPublicMultiWorkspaceScopeAndRetargetRevocation (0.01s)\n"}
+{"Time":"2026-10-16T13:26:17.307658433Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestPublicMultiWorkspaceScopeAndRetargetRevocation","Elapsed":0.01}
+{"Time":"2026-10-16T13:26:17.307664011Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestExternalApprovalCannotSurviveTakeover"}
+{"Time":"2026-10-16T13:26:17.307667436Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestExternalApprovalCannotSurviveTakeover","Output":"=== RUN   TestExternalApprovalCannotSurviveTakeover\n"}
+{"Time":"2026-10-16T13:26:17.309679237Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestExternalApprovalCannotSurviveTakeover","Output":"--- PASS: TestExternalApprovalCannotSurviveTakeover (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.309703453Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestExternalApprovalCannotSurviveTakeover","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.30970801Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly"}
+{"Time":"2026-10-16T13:26:17.309712967Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly\n"}
+{"Time":"2026-10-16T13:26:17.310685323Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/696"}
+{"Time":"2026-10-16T13:26:17.310701577Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/tasks/696\n"}
+{"Time":"2026-10-16T13:26:17.310842565Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/tasks/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.310849115Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.310851919Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/696"}
+{"Time":"2026-10-16T13:26:17.310854082Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/tasks/action/696\n"}
+{"Time":"2026-10-16T13:26:17.311957241Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/tasks/action/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.311974286Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.311985743Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/696"}
+{"Time":"2026-10-16T13:26:17.3119903Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/696\n"}
+{"Time":"2026-10-16T13:26:17.311995698Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.311999053Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312002227Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/696"}
+{"Time":"2026-10-16T13:26:17.312004901Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/696\n"}
+{"Time":"2026-10-16T13:26:17.312009879Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312013624Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.31202457Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/696"}
+{"Time":"2026-10-16T13:26:17.312027144Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/696\n"}
+{"Time":"2026-10-16T13:26:17.31203085Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312033794Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312036959Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/696"}
+{"Time":"2026-10-16T13:26:17.312039713Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/stream/696\n"}
+{"Time":"2026-10-16T13:26:17.312043158Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/stream/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312046102Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312048526Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/696"}
+{"Time":"2026-10-16T13:26:17.312050879Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/browser/frame/696\n"}
+{"Time":"2026-10-16T13:26:17.312054955Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/browser/frame/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312061064Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312064459Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/696"}
+{"Time":"2026-10-16T13:26:17.312067213Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/696\n"}
+{"Time":"2026-10-16T13:26:17.312071119Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312074604Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312078059Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/696"}
+{"Time":"2026-10-16T13:26:17.312081104Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/696","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/696\n"}
+{"Time":"2026-10-16T13:26:17.31208539Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/696","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/696 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312088835Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/696","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312091769Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/0b9"}
+{"Time":"2026-10-16T13:26:17.312094974Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/tasks/0b9\n"}
+{"Time":"2026-10-16T13:26:17.31209864Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/tasks/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312102395Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.31210574Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/0b9"}
+{"Time":"2026-10-16T13:26:17.312108374Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/tasks/action/0b9\n"}
+{"Time":"2026-10-16T13:26:17.312112079Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/tasks/action/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312115695Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.31211906Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/0b9"}
+{"Time":"2026-10-16T13:26:17.312121393Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/0b9\n"}
+{"Time":"2026-10-16T13:26:17.312130457Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312134182Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312137547Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/0b9"}
+{"Time":"2026-10-16T13:26:17.312140692Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/0b9\n"}
+{"Time":"2026-10-16T13:26:17.312144888Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312148443Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312151518Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/0b9"}
+{"Time":"2026-10-16T13:26:17.312154102Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/0b9\n"}
+{"Time":"2026-10-16T13:26:17.312158077Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312162003Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312165048Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/0b9"}
+{"Time":"2026-10-16T13:26:17.312170716Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/stream/0b9\n"}
+{"Time":"2026-10-16T13:26:17.312174061Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/stream/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312177085Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.31217997Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/0b9"}
+{"Time":"2026-10-16T13:26:17.312182594Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/browser/frame/0b9\n"}
+{"Time":"2026-10-16T13:26:17.3121869Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/browser/frame/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312191096Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312194561Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/0b9"}
+{"Time":"2026-10-16T13:26:17.312199959Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/0b9\n"}
+{"Time":"2026-10-16T13:26:17.312204516Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312207931Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312211386Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/0b9"}
+{"Time":"2026-10-16T13:26:17.31221398Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/0b9","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/0b9\n"}
+{"Time":"2026-10-16T13:26:17.312217455Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/0b9","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/0b9 (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312220349Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/0b9","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312223824Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/"}
+{"Time":"2026-10-16T13:26:17.312227009Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/tasks/\n"}
+{"Time":"2026-10-16T13:26:17.312231566Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/tasks/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312235542Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312239077Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/"}
+{"Time":"2026-10-16T13:26:17.312242061Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/tasks/action/\n"}
+{"Time":"2026-10-16T13:26:17.312245947Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/tasks/action/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312260509Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/tasks/action/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312269612Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/"}
+{"Time":"2026-10-16T13:26:17.312272737Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/\n"}
+{"Time":"2026-10-16T13:26:17.312279417Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312282181Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312285185Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/"}
+{"Time":"2026-10-16T13:26:17.312290413Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/\n"}
+{"Time":"2026-10-16T13:26:17.312295Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312298565Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/desktops/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312301579Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/"}
+{"Time":"2026-10-16T13:26:17.312303893Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/\n"}
+{"Time":"2026-10-16T13:26:17.312312786Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312316061Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/ticket/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312318815Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/"}
+{"Time":"2026-10-16T13:26:17.312320998Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/machines/stream/\n"}
+{"Time":"2026-10-16T13:26:17.312324263Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/machines/stream/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312327127Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/machines/stream/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312331554Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/"}
+{"Time":"2026-10-16T13:26:17.312334388Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/browser/frame/\n"}
+{"Time":"2026-10-16T13:26:17.312347307Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/browser/frame/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312352134Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.31235589Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/"}
+{"Time":"2026-10-16T13:26:17.312358944Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/\n"}
+{"Time":"2026-10-16T13:26:17.312562304Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312571898Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/browser/frame-input/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312580181Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/"}
+{"Time":"2026-10-16T13:26:17.312583335Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/","Output":"=== RUN   TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/\n"}
+{"Time":"2026-10-16T13:26:17.312678596Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/ (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312687599Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly//v1/mcp-surface/","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312940703Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly","Output":"--- PASS: TestNewControlSurfacesAreAdminOnly (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.312949897Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestNewControlSurfacesAreAdminOnly","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.312953812Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestTasksPersistBeforeBrowserAndScopeActions"}
+{"Time":"2026-10-16T13:26:17.312956406Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTasksPersistBeforeBrowserAndScopeActions","Output":"=== RUN   TestTasksPersistBeforeBrowserAndScopeActions\n"}
+{"Time":"2026-10-16T13:26:17.314514908Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTasksPersistBeforeBrowserAndScopeActions","Output":"--- PASS: TestTasksPersistBeforeBrowserAndScopeActions (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.314528628Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestTasksPersistBeforeBrowserAndScopeActions","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.314533034Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestTaskLifecycleRetainsArtifactsAndArchives"}
+{"Time":"2026-10-16T13:26:17.314536089Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTaskLifecycleRetainsArtifactsAndArchives","Output":"=== RUN   TestTaskLifecycleRetainsArtifactsAndArchives\n"}
+{"Time":"2026-10-16T13:26:17.318983587Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestTaskLifecycleRetainsArtifactsAndArchives","Output":"--- PASS: TestTaskLifecycleRetainsArtifactsAndArchives (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.318997367Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestTaskLifecycleRetainsArtifactsAndArchives","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.319002204Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestParentTakeoverCancelsTaskLease"}
+{"Time":"2026-10-16T13:26:17.31900578Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestParentTakeoverCancelsTaskLease","Output":"=== RUN   TestParentTakeoverCancelsTaskLease\n"}
+{"Time":"2026-10-16T13:26:17.321559912Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestParentTakeoverCancelsTaskLease","Output":"--- PASS: TestParentTakeoverCancelsTaskLease (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.321572871Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestParentTakeoverCancelsTaskLease","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.321577417Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestCompactMCPDiscoveryMatchesDispatch"}
+{"Time":"2026-10-16T13:26:17.321580422Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestCompactMCPDiscoveryMatchesDispatch","Output":"=== RUN   TestCompactMCPDiscoveryMatchesDispatch\n"}
+{"Time":"2026-10-16T13:26:17.323687183Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestCompactMCPDiscoveryMatchesDispatch","Output":"--- PASS: TestCompactMCPDiscoveryMatchesDispatch (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.323702546Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestCompactMCPDiscoveryMatchesDispatch","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.323705721Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestLegacyIdentityPinsAreEnforced"}
+{"Time":"2026-10-16T13:26:17.323708595Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestLegacyIdentityPinsAreEnforced","Output":"=== RUN   TestLegacyIdentityPinsAreEnforced\n"}
+{"Time":"2026-10-16T13:26:17.325663372Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestLegacyIdentityPinsAreEnforced","Output":"--- PASS: TestLegacyIdentityPinsAreEnforced (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.325673607Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestLegacyIdentityPinsAreEnforced","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.325676271Z","Action":"run","Package":"axenra.local/app/internal/server","Test":"TestMachineBindingAndInventoryRemainPassive"}
+{"Time":"2026-10-16T13:26:17.325678033Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineBindingAndInventoryRemainPassive","Output":"=== RUN   TestMachineBindingAndInventoryRemainPassive\n"}
+{"Time":"2026-10-16T13:26:17.327972221Z","Action":"output","Package":"axenra.local/app/internal/server","Test":"TestMachineBindingAndInventoryRemainPassive","Output":"--- PASS: TestMachineBindingAndInventoryRemainPassive (0.00s)\n"}
+{"Time":"2026-10-16T13:26:17.328006752Z","Action":"pass","Package":"axenra.local/app/internal/server","Test":"TestMachineBindingAndInventoryRemainPassive","Elapsed":0}
+{"Time":"2026-10-16T13:26:17.328011449Z","Action":"output","Package":"axenra.local/app/internal/server","Output":"PASS\n"}
+{"Time":"2026-10-16T13:26:17.332166515Z","Action":"output","Package":"axenra.local/app/internal/server","Output":"ok  \taxenra.local/app/internal/server\t5.376s\n"}
+{"Time":"2026-10-16T13:26:17.332183661Z","Action":"pass","Package":"axenra.local/app/internal/server","Elapsed":5.376}
+{"Time":"2026-10-16T13:26:20.944632428Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"    screenshot_chromium_test.go:99: Aged hidden capture 0 completed in 46.274002ms with correct B pixels and unchanged focus/control\n"}
+{"Time":"2026-10-16T13:26:21.267851459Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"    screenshot_chromium_test.go:99: Aged hidden capture 1 completed in 22.70357ms with correct B pixels and unchanged focus/control\n"}
+{"Time":"2026-10-16T13:26:21.597604153Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"    screenshot_chromium_test.go:99: Aged hidden capture 2 completed in 29.182127ms with correct B pixels and unchanged focus/control\n"}
+{"Time":"2026-10-16T13:26:21.924601869Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"    screenshot_chromium_test.go:99: Aged hidden capture 3 completed in 26.285945ms with correct B pixels and unchanged focus/control\n"}
+{"Time":"2026-10-16T13:26:22.247080225Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"    screenshot_chromium_test.go:99: Aged hidden capture 4 completed in 21.864056ms with correct B pixels and unchanged focus/control\n"}
+{"Time":"2026-10-16T13:26:22.567212394Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"    screenshot_chromium_test.go:99: Aged hidden capture 5 completed in 19.559387ms with correct B pixels and unchanged focus/control\n"}
+{"Time":"2026-10-16T13:26:22.951542549Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Output":"--- PASS: TestChromiumAgedBackgroundObservation (8.49s)\n"}
+{"Time":"2026-10-16T13:26:22.951585943Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumAgedBackgroundObservation","Elapsed":8.49}
+{"Time":"2026-10-16T13:26:22.951594005Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestTargetsFailClosedWithoutASelection"}
+{"Time":"2026-10-16T13:26:22.951596629Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestTargetsFailClosedWithoutASelection","Output":"=== RUN   TestTargetsFailClosedWithoutASelection\n"}
+{"Time":"2026-10-16T13:26:22.951953606Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestTargetsFailClosedWithoutASelection","Output":"--- PASS: TestTargetsFailClosedWithoutASelection (0.00s)\n"}
+{"Time":"2026-10-16T13:26:22.951960706Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestTargetsFailClosedWithoutASelection","Elapsed":0}
+{"Time":"2026-10-16T13:26:22.95196331Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestSnapshotReferencesBindToTheirOwnedTab"}
+{"Time":"2026-10-16T13:26:22.951965183Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestSnapshotReferencesBindToTheirOwnedTab","Output":"=== RUN   TestSnapshotReferencesBindToTheirOwnedTab\n"}
+{"Time":"2026-10-16T13:26:22.952168002Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestSnapshotReferencesBindToTheirOwnedTab","Output":"--- PASS: TestSnapshotReferencesBindToTheirOwnedTab (0.00s)\n"}
+{"Time":"2026-10-16T13:26:22.9521733Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestSnapshotReferencesBindToTheirOwnedTab","Elapsed":0}
+{"Time":"2026-10-16T13:26:22.952175614Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestObservationDoesNotQueueBehindAnAgentAction"}
+{"Time":"2026-10-16T13:26:22.952177356Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestObservationDoesNotQueueBehindAnAgentAction","Output":"=== RUN   TestObservationDoesNotQueueBehindAnAgentAction\n"}
+{"Time":"2026-10-16T13:26:22.952393766Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestObservationDoesNotQueueBehindAnAgentAction","Output":"--- PASS: TestObservationDoesNotQueueBehindAnAgentAction (0.00s)\n"}
+{"Time":"2026-10-16T13:26:22.95239654Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestObservationDoesNotQueueBehindAnAgentAction","Elapsed":0}
+{"Time":"2026-10-16T13:26:22.952421026Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestChromiumViewportAndPasswordFollowup"}
+{"Time":"2026-10-16T13:26:22.952423279Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumViewportAndPasswordFollowup","Output":"=== RUN   TestChromiumViewportAndPasswordFollowup\n"}
+{"Time":"2026-10-16T13:26:23.416902603Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestChromiumViewportAndPasswordFollowup","Output":"--- PASS: TestChromiumViewportAndPasswordFollowup (0.46s)\n"}
+{"Time":"2026-10-16T13:26:23.416968721Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestChromiumViewportAndPasswordFollowup","Elapsed":0.46}
+{"Time":"2026-10-16T13:26:23.416977904Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestViewportPreservesAgentLeaseAndTarget"}
+{"Time":"2026-10-16T13:26:23.41698198Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestViewportPreservesAgentLeaseAndTarget","Output":"=== RUN   TestViewportPreservesAgentLeaseAndTarget\n"}
+{"Time":"2026-10-16T13:26:23.417163598Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestViewportPreservesAgentLeaseAndTarget","Output":"--- PASS: TestViewportPreservesAgentLeaseAndTarget (0.00s)\n"}
+{"Time":"2026-10-16T13:26:23.417172311Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestViewportPreservesAgentLeaseAndTarget","Elapsed":0}
+{"Time":"2026-10-16T13:26:23.417182847Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestViewportQueuesWithoutCancellingAnAgentAction"}
+{"Time":"2026-10-16T13:26:23.417186633Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestViewportQueuesWithoutCancellingAnAgentAction","Output":"=== RUN   TestViewportQueuesWithoutCancellingAnAgentAction\n"}
+{"Time":"2026-10-16T13:26:23.483485764Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestViewportQueuesWithoutCancellingAnAgentAction","Output":"--- PASS: TestViewportQueuesWithoutCancellingAnAgentAction (0.07s)\n"}
+{"Time":"2026-10-16T13:26:23.483529489Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestViewportQueuesWithoutCancellingAnAgentAction","Elapsed":0.07}
+{"Time":"2026-10-16T13:26:23.483538252Z","Action":"run","Package":"axenra.local/app/internal/browser","Test":"TestViewportRejectsUnownedAndInvalidSettings"}
+{"Time":"2026-10-16T13:26:23.483542358Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestViewportRejectsUnownedAndInvalidSettings","Output":"=== RUN   TestViewportRejectsUnownedAndInvalidSettings\n"}
+{"Time":"2026-10-16T13:26:23.483695554Z","Action":"output","Package":"axenra.local/app/internal/browser","Test":"TestViewportRejectsUnownedAndInvalidSettings","Output":"--- PASS: TestViewportRejectsUnownedAndInvalidSettings (0.00s)\n"}
+{"Time":"2026-10-16T13:26:23.483698829Z","Action":"pass","Package":"axenra.local/app/internal/browser","Test":"TestViewportRejectsUnownedAndInvalidSettings","Elapsed":0}
+{"Time":"2026-10-16T13:26:23.483700912Z","Action":"output","Package":"axenra.local/app/internal/browser","Output":"FAIL\n"}
+{"Time":"2026-10-16T13:26:23.484731774Z","Action":"output","Package":"axenra.local/app/internal/browser","Output":"FAIL\taxenra.local/app/internal/browser\t11.529s\n"}
+{"Time":"2026-10-16T13:26:23.484753116Z","Action":"fail","Package":"axenra.local/app/internal/browser","Elapsed":11.529}

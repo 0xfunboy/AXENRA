@@ -1,0 +1,7 @@
+{
+  "id": "review-20261016-001",
+  "chatId": "REPLACE_WITH_ACTUAL_CHAT_ID",
+  "revision": 1,
+  "text": "Review the authorized workspace without modifying files or executing commands. Report findings and evidence.",
+  "attachments": []
+}

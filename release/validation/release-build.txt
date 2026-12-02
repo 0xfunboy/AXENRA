@@ -1,0 +1,43 @@
+go build -trimpath -buildvcs=false -o internal/server/web/ui.wasm ./cmd/axenra-ui
+go test -count=1 ./...
+?   	axenra.local/app/cmd/axenra	[no test files]
+?   	axenra.local/app/cmd/release	[no test files]
+?   	axenra.local/app/cmd/smoke	[no test files]
+ok  	axenra.local/app/internal/approval	0.017s
+ok  	axenra.local/app/internal/atp	0.023s
+ok  	axenra.local/app/internal/browser	0.086s
+ok  	axenra.local/app/internal/cdp	0.026s
+ok  	axenra.local/app/internal/chat	0.536s
+ok  	axenra.local/app/internal/cli	0.014s
+ok  	axenra.local/app/internal/computer	0.004s
+ok  	axenra.local/app/internal/control	0.006s
+ok  	axenra.local/app/internal/desktopview	0.007s
+ok  	axenra.local/app/internal/github	0.009s
+ok  	axenra.local/app/internal/gitops	0.253s
+ok  	axenra.local/app/internal/identity	0.005s
+ok  	axenra.local/app/internal/jobs	0.015s
+?   	axenra.local/app/internal/proc	[no test files]
+?   	axenra.local/app/internal/quota	[no test files]
+ok  	axenra.local/app/internal/mcp	0.005s
+ok  	axenra.local/app/internal/processenv	0.005s
+ok  	axenra.local/app/internal/project	0.093s
+ok  	axenra.local/app/internal/rfbclient	0.012s
+?   	axenra.local/app/internal/service	[no test files]
+ok  	axenra.local/app/internal/server	0.411s
+ok  	axenra.local/app/internal/ssh	2.439s
+ok  	axenra.local/app/internal/store	0.097s
+ok  	axenra.local/app/internal/taskboard	0.125s
+ok  	axenra.local/app/internal/transfer	0.013s
+ok  	axenra.local/app/internal/tunnel	0.063s
+ok  	axenra.local/app/internal/updates	0.108s
+ok  	axenra.local/app/internal/vault	0.007s
+ok  	axenra.local/app/internal/workflow	0.009s
+ok  	axenra.local/app/internal/workspace	0.008s
+ok  	axenra.local/app/internal/wsstream	0.003s
+go vet ./...
+go build -trimpath -buildvcs=false -ldflags=-s -w -o release/platforms/linux-amd64/axenra ./cmd/axenra
+go build -trimpath -buildvcs=false -ldflags=-s -w -o release/platforms/linux-arm64/axenra ./cmd/axenra
+go build -trimpath -buildvcs=false -ldflags=-s -w -o release/platforms/darwin-amd64/axenra ./cmd/axenra
+go build -trimpath -buildvcs=false -ldflags=-s -w -o release/platforms/darwin-arm64/axenra ./cmd/axenra
+go build -trimpath -buildvcs=false -ldflags=-s -w -o release/platforms/windows-amd64/axenra.exe ./cmd/axenra
+go build -trimpath -buildvcs=false -ldflags=-s -w -o release/platforms/windows-arm64/axenra.exe ./cmd/axenra

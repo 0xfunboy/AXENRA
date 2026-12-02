@@ -1,0 +1,9 @@
+{
+  "action": "preview",
+  "config": {
+    "executable": "/REPLACE_WITH_TRUSTED_CLOUDFLARED",
+    "credentialsFile": "/REPLACE_WITH_EXISTING_NAMED_TUNNEL_CREDENTIALS.json",
+    "hostname": "tools.example.com",
+    "autoStart": false
+  }
+}

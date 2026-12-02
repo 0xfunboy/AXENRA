@@ -1,0 +1,55 @@
+{
+  "artifacts": [
+    {
+      "target": "linux/amd64",
+      "path": "release/platforms/linux-amd64/axenra",
+      "size": 18452632,
+      "sha256": "c8262ab4ba8de37b5fa671b5a19570e2f277b75a59195498cec3b2d82d22072c",
+      "runtimeTested": true,
+      "runtimeQualification": "30 control, file, job, task-metadata and MCP-surface smoke checks. No actual ChatGPT account, SSH server or full desktop qualification."
+    },
+    {
+      "target": "linux/arm64",
+      "path": "release/platforms/linux-arm64/axenra",
+      "size": 18088088,
+      "sha256": "b6de9852d671fe1b3edd6f04181f7add71400cdcb9f18eb53b682014114f90df",
+      "runtimeTested": false
+    },
+    {
+      "target": "darwin/amd64",
+      "path": "release/platforms/darwin-amd64/axenra",
+      "size": 18649424,
+      "sha256": "897010dcce2e07bb4b20f433419d9bed73c1595fef112b5cf8f33a8484a199c5",
+      "runtimeTested": false
+    },
+    {
+      "target": "darwin/arm64",
+      "path": "release/platforms/darwin-arm64/axenra",
+      "size": 18374338,
+      "sha256": "0c021949b197dca310b0ffac198a8651662598e038e8a20939df199f7e713474",
+      "runtimeTested": false
+    },
+    {
+      "target": "windows/amd64",
+      "path": "release/platforms/windows-amd64/axenra.exe",
+      "size": 18697216,
+      "sha256": "57394fc4a6db2f196e5a526a01ecc8058237e612dbacab8ec8954f511bb84d1d",
+      "runtimeTested": false
+    },
+    {
+      "target": "windows/arm64",
+      "path": "release/platforms/windows-arm64/axenra.exe",
+      "size": 18144768,
+      "sha256": "fa3d7840b1d175e562ae4b83ec85a617e2b85a0d47c966d816630418e88d3414",
+      "runtimeTested": false
+    }
+  ],
+  "buildHost": "linux/amd64",
+  "builtAt": "2026-10-16T13:39:27.095058773Z",
+  "cgoEnabled": false,
+  "go": "go1.23.2",
+  "name": "AXENRA",
+  "productionQualified": false,
+  "qualification": "See docs/VALIDATION.md. A successful build is not a runtime qualification.",
+  "version": "1.1.0-rc.1"
+}
