@@ -5,13 +5,15 @@
 
 **AXENRA is a Go workbench for the ordinary ChatGPT website, isolated browser tasks and explicitly authorized local or SSH workspaces.** One executable serves the interface, runs the controller, manages tools and exposes the CLI. The interactive frontend is written in Go and compiled to WebAssembly.
 
-The 1.1 release adds a task-oriented browser workbench, durable operation receipts, explicit outcome checks, guarded screenshot input, a dedicated machine viewer and a new visual identity. It extends the delivered Go application rather than launching two products side by side.
+Version 1.1 adds a browser task workbench, guarded screenshot input, a dedicated machine viewer and a new visual identity.
+
+**What happens if a task is interrupted?** AXENRA records the operation before acting. If the browser submits a form and the connection drops before a response arrives, the task keeps the uncertain outcome for review. Restarting the controller won’t submit the form a second time. A task passes verification only when every required check has fresh evidence. See the [task registry](internal/taskboard/store.go) and [recovery tests](internal/taskboard/store_test.go).
 
 > **Release: 1.1.0-rc.1. Evaluation build, not production-qualified.** Source, six cross-platform binaries, tests and evidence are included. Real ChatGPT account/MCP enrollment, deployment on your SSH servers, native Windows/macOS execution and an independent security review remain release gates. The included artifacts were built with Go 1.23.2 because an updated toolchain could not be fetched in this environment. Rebuild with a supported patched compiler before production deployment. [Qualification](docs/PRODUCTION-GATES.md) · [Validation](docs/VALIDATION.md)
 
 ![Actual AXENRA Go/WASM interface and a local browser acceptance fixture](docs/screenshots/browser.png)
 
-*Actual running frontend and actual owned Chromium task, captured during an automated local test. The page is explicitly synthetic. No production ChatGPT account or user server is depicted.*
+*The running Go/WASM interface and a Chromium task captured in an automated local test. The sample page uses synthetic data.*
 
 ## One model path, without substitutes
 
