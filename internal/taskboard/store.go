@@ -8,12 +8,13 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"errors"
-	"fmt"
 	"os"
+	"slices"
 	"sort"
 	"strings"
 	"sync"
 	"time"
+	"unicode/utf8"
 
 	"axenra.local/app/internal/browser"
 	"axenra.local/app/internal/store"
@@ -173,11 +174,29 @@ func Validate(d Definition) error {
 	}
 	return nil
 }
+func cloneTime(t *time.Time) *time.Time {
+	if t == nil {
+		return nil
+	}
+	value := *t
+	return &value
+}
+
+// Keep snapshots independent of the registry without a JSON round trip under
+// the manager lock. New mutable Task fields must be copied here as well.
 func clone(t Task) Task {
-	b, _ := json.Marshal(t)
-	var out Task
-	_ = json.Unmarshal(b, &out)
-	return out
+	t.Checks = slices.Clone(t.Checks)
+	t.Evidence = slices.Clone(t.Evidence)
+	t.History = slices.Clone(t.History)
+	for i := range t.History {
+		t.History[i].Evidence = slices.Clone(t.History[i].Evidence)
+	}
+	t.Receipts = slices.Clone(t.Receipts)
+	for i := range t.Receipts {
+		t.Receipts[i].Finished = cloneTime(t.Receipts[i].Finished)
+	}
+	t.VerifiedAt = cloneTime(t.VerifiedAt)
+	return t
 }
 func hash(v any) string {
 	b, _ := json.Marshal(v)
@@ -446,8 +465,12 @@ func (m *Manager) Receipt(t Task, id string) (Receipt, error) {
 	return Receipt{}, ErrNotFound
 }
 func truncate(s string, n int) string {
-	if len(s) <= n {
-		return s
+	if len(s) > n {
+		s = s[:n] + "…"
 	}
-	return fmt.Sprintf("%s…", s[:n])
+	if !utf8.ValidString(s) {
+		// Match the old JSON clone's one replacement per invalid byte.
+		return string([]rune(s))
+	}
+	return s
 }
